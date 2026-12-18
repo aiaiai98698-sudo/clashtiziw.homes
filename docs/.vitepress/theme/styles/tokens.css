@@ -1,0 +1,62 @@
+:root {
+  /* clash梯子王 Original Site DNA — Compact Network Subscription Ranking Workbench */
+  --ctw-canvas: #FAFAF7;
+  --ctw-surface: #FFFFFF;
+  --ctw-panel: #F0F3F8;
+  --ctw-panel-hover: #E6ECF5;
+  --ctw-indigo: #263B80;
+  --ctw-indigo-dark: #1C2B60;
+  --ctw-indigo-soft: #EEF2FA;
+  --ctw-nav: #233052;
+  --ctw-nav-hover: #2E406D;
+  --ctw-gold: #B99A64;
+  --ctw-gold-dark: #8C6F3C;
+  --ctw-gold-soft: #FBF6EC;
+  --ctw-gold-border: #E4D2B0;
+
+  --ctw-text: #202638;
+  --ctw-text-secondary: #434E68;
+  --ctw-text-muted: #5F6B85;
+
+  --ctw-border: #DCE2EC;
+  --ctw-border-strong: #C2CDDF;
+
+  /* Status tokens (WCAG AA compliant on light surfaces) */
+  --ctw-ok-bg: #E8F7F1;
+  --ctw-ok-text: #116447;
+  --ctw-warn-bg: #FEF5E6;
+  --ctw-warn-text: #8A5308;
+  --ctw-danger-bg: #FDEEEF;
+  --ctw-danger-text: #9B222F;
+  --ctw-neutral-bg: #EEF2F7;
+  --ctw-neutral-text: #475569;
+
+  /* Network Observatory Dark Chart Tokens (Chart Spec V2.0) */
+  --obs-bg: #101827;
+  --obs-panel: #172235;
+  --obs-panel-2: #1E2B40;
+  --obs-border: #334155;
+  --obs-grid: #29374B;
+  --obs-text: #F1F5F9;
+  --obs-muted: #B3C0D1;
+  --obs-data: #8CA9D6;
+  --obs-ok: #54C6A0;
+  --obs-warn: #E7B96B;
+  --obs-fail: #F08B94;
+  --obs-unknown: #A0AABC;
+
+  /* Typography */
+  --ctw-font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", "Helvetica Neue", Arial, sans-serif;
+  --ctw-font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+
+  /* Geometry & Elevation */
+  --ctw-radius-sm: 6px;
+  --ctw-radius-md: 10px;
+  --ctw-radius-lg: 14px;
+  --ctw-shadow-xs: 0 1px 2px rgba(24, 34, 62, 0.05);
+  --ctw-shadow-sm: 0 2px 6px rgba(24, 34, 62, 0.06), 0 1px 2px rgba(24, 34, 62, 0.04);
+  --ctw-shadow-md: 0 8px 20px rgba(24, 34, 62, 0.08), 0 2px 6px rgba(24, 34, 62, 0.04);
+
+  --ctw-max-w: 1380px;
+  --ctw-sidebar-w: 268px;
+}

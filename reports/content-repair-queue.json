@@ -1,0 +1,29 @@
+{
+  "auditedAt": "2026-12-18",
+  "totalUrls": 124,
+  "sTierCount": 31,
+  "missingProsePages": [],
+  "duplicateSimilarityPairsOverThreshold": 0,
+  "maxBrandPair": {
+    "pair": "/brands/ermaoyun/ vs /brands/weitu/",
+    "jaccard": 0.142
+  },
+  "pendingFactVerificationQueue": [
+    {
+      "id": "conf-gsy-tiers",
+      "topic": "套餐档位数量",
+      "status": "WARN_DISCLOSED"
+    },
+    {
+      "id": "conf-kexinyun-date",
+      "topic": "测速截图完整日期",
+      "status": "WARN_DISCLOSED"
+    },
+    {
+      "id": "conf-12-brands-table",
+      "topic": "12 家品牌缺少完整多档套餐表",
+      "status": "WARN_DISCLOSED"
+    }
+  ],
+  "status": "QUEUE_CLEAN_EXCEPT_DISCLOSED_FACTS"
+}

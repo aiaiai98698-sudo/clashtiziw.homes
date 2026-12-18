@@ -1,0 +1,170 @@
+{
+  "project": "clashtiziw.homes (clash梯子王)",
+  "auditVersion": "V2.0 Read-Only Preventive Audit",
+  "auditedAt": "2026-12-18",
+  "environment": "Local VitePress Production Candidate (docs/.vitepress/dist) + Local Preview (http://127.0.0.1:4173)",
+  "coverage": {
+    "staticFullScan": "124/124 pages (100%)",
+    "liveHttpSample": "39 core routes & endpoints",
+    "noJsSsrSample": "6 data-heavy routes",
+    "responsiveMatrix": "30 viewport checks across 10 widths (320-1920px)"
+  },
+  "summary": {
+    "auditedAt": "2026-12-18",
+    "distPages": 124,
+    "mdPages": 124,
+    "indexablePages": 122,
+    "sitemapCount": 122,
+    "llmsTxtExists": true,
+    "rssCount": 60,
+    "dupTitlesCount": 0,
+    "dupDescsCount": 0,
+    "canonicalIssuesCount": 0,
+    "robotsIssuesCount": 0,
+    "h1IssuesCount": 0,
+    "ogIssuesCount": 0,
+    "ogSvgOnly": false,
+    "schemaIssuesCount": 0,
+    "brokenInternalCount": 0,
+    "orphanCount": 0,
+    "externalNoRelCount": 0,
+    "affVerified": "34/34",
+    "affErrorsCount": 0,
+    "sourceMapsFoundCount": 0,
+    "leakIssuesCount": 0,
+    "totalImages": 181,
+    "missingImgDims": 0,
+    "missingImgAlt": 0,
+    "totalInternalLinks": 18226,
+    "faqCount": 858,
+    "simPairsCount": 0,
+    "maxSimPair": {
+      "a": "/brands/ermaoyun/",
+      "b": "/brands/weitu/",
+      "jaccard": 0.142
+    },
+    "topSimPairs": [],
+    "httpChecksCount": 39,
+    "httpFailures": [],
+    "noJsChecks": [
+      {
+        "url": "/",
+        "h1": "2026–2027 Clash 梯子推荐与机场排行榜",
+        "cjk": 12819,
+        "tables": 6
+      },
+      {
+        "url": "/ranking/",
+        "h1": "2026–2027 综合机场排行榜与梯子推荐研究总论",
+        "cjk": 20375,
+        "tables": 4
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "h1": "光速云机场深度评测：套餐价格、优惠码 AMM、三网实测与 Clash 兼容性全解",
+        "cjk": 13278,
+        "tables": 5
+      },
+      {
+        "url": "/plans/",
+        "h1": "全库 251 条机场套餐价格数据库与行业定价体系研究",
+        "cjk": 18091,
+        "tables": 8
+      },
+      {
+        "url": "/clients/",
+        "h1": "28 款机场代理客户端大全与全平台兼容性矩阵",
+        "cjk": 13436,
+        "tables": 6
+      },
+      {
+        "url": "/tools/",
+        "h1": "12 款免费网络消费决策工具工作台与计算手册",
+        "cjk": 14740,
+        "tables": 10
+      }
+    ],
+    "pfResults": {
+      "光速云": 12,
+      "Clash Verge Rev": 12,
+      "Shadowsocks": 12,
+      "节点超时": 12
+    },
+    "vpChecksCount": 30,
+    "vpOverflowCount": 0,
+    "consoleErrs": [],
+    "pageErrs": []
+  },
+  "dimensions": [
+    {
+      "id": "D1",
+      "name": "抓取、索引与规范化",
+      "weight": 25,
+      "coveragePct": 83.3,
+      "measuredScore": 100.0,
+      "evalWeight": 20.83,
+      "notMeasuredChecks": [
+        "CRAWL-06"
+      ]
+    },
+    {
+      "id": "D2",
+      "name": "内容原创性与商业合规",
+      "weight": 20,
+      "coveragePct": 100.0,
+      "measuredScore": 100.0,
+      "evalWeight": 20.0,
+      "notMeasuredChecks": []
+    },
+    {
+      "id": "D3",
+      "name": "GEO/AEO 与内容完整性",
+      "weight": 20,
+      "coveragePct": 75.0,
+      "measuredScore": 100.0,
+      "evalWeight": 15.0,
+      "notMeasuredChecks": [
+        "GEO-04"
+      ]
+    },
+    {
+      "id": "D4",
+      "name": "事实证据及可信度",
+      "weight": 15,
+      "coveragePct": 100.0,
+      "measuredScore": 83.3,
+      "evalWeight": 15.0,
+      "notMeasuredChecks": []
+    },
+    {
+      "id": "D5",
+      "name": "Head / Schema / SERP",
+      "weight": 10,
+      "coveragePct": 100.0,
+      "measuredScore": 100.0,
+      "evalWeight": 10.0,
+      "notMeasuredChecks": []
+    },
+    {
+      "id": "D6",
+      "name": "移动体验 / 性能 / 搜索 / 部署",
+      "weight": 10,
+      "coveragePct": 75.0,
+      "measuredScore": 100.0,
+      "evalWeight": 7.5,
+      "notMeasuredChecks": [
+        "UX-04"
+      ]
+    }
+  ],
+  "overallCoveragePct": 88.3,
+  "overallMeasuredScore": 97.2,
+  "statusSummary": {
+    "PASS": 21,
+    "FAIL": 0,
+    "WARN": 1,
+    "BLOCKED": 3,
+    "NOT_RUN": 0,
+    "N/A": 0
+  }
+}

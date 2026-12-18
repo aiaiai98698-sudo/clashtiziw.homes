@@ -1,0 +1,27 @@
+{
+  "project": "clashtiziw.homes (clash梯子王)",
+  "specVersion": "V6.0 Pre-Launch SEO/GEO/AEO Infrastructure + V2.0 Preventive Audit",
+  "auditedAt": "2026-12-18",
+  "canonicalDomain": "https://clashtiziw.homes",
+  "domainSource": "docs/.vitepress/config.ts + user prompt specification",
+  "framework": "VitePress 1.6.4 + Vue 3.5 + TypeScript + Pagefind",
+  "stage": "awaiting-deployment",
+  "environmentMatrix": {
+    "localPreview": "PASS",
+    "localProductionCandidate": "PASS",
+    "liveProductionHttp": "BLOCKED (awaiting user deployment authorization)",
+    "searchPlatforms": "BLOCKED (awaiting ownership verification & post-deploy sitemap submission)"
+  },
+  "counts": {
+    "brands": 34,
+    "plans": 251,
+    "clients": 28,
+    "keywords": 1232,
+    "entities": 129,
+    "distPages": 124,
+    "indexablePages": 122,
+    "sitemapUrls": 122,
+    "blockingFailures": 0,
+    "warnings": 1
+  }
+}

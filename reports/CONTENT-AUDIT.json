@@ -1,0 +1,196 @@
+{
+  "auditedAt": "2026-12-17",
+  "totalMarkdownFiles": 124,
+  "totalPureCjkChars": 575415,
+  "unparsedBoldPages": 0,
+  "longFormPillarsOver8k": [
+    {
+      "file": "resources/index.md",
+      "pureCjkChars": 13054
+    },
+    {
+      "file": "troubleshooting/index.md",
+      "pureCjkChars": 12073
+    },
+    {
+      "file": "tools/index.md",
+      "pureCjkChars": 12058
+    },
+    {
+      "file": "performance/methodology/index.md",
+      "pureCjkChars": 12052
+    },
+    {
+      "file": "ranking/index.md",
+      "pureCjkChars": 11082
+    },
+    {
+      "file": "brands/index.md",
+      "pureCjkChars": 11077
+    },
+    {
+      "file": "risks/vpn-vs-proxy/index.md",
+      "pureCjkChars": 11036
+    },
+    {
+      "file": "ranking/high-traffic/index.md",
+      "pureCjkChars": 11027
+    },
+    {
+      "file": "scenarios/index.md",
+      "pureCjkChars": 11015
+    },
+    {
+      "file": "ranking/budget/index.md",
+      "pureCjkChars": 10894
+    },
+    {
+      "file": "knowledge/index.md",
+      "pureCjkChars": 10870
+    },
+    {
+      "file": "risks/index.md",
+      "pureCjkChars": 10834
+    },
+    {
+      "file": "performance/index.md",
+      "pureCjkChars": 10827
+    },
+    {
+      "file": "plans/index.md",
+      "pureCjkChars": 10816
+    },
+    {
+      "file": "guides/index.md",
+      "pureCjkChars": 10777
+    },
+    {
+      "file": "plans/cost-analysis/index.md",
+      "pureCjkChars": 10741
+    },
+    {
+      "file": "clash/index.md",
+      "pureCjkChars": 10722
+    },
+    {
+      "file": "clients/platform-mobile/index.md",
+      "pureCjkChars": 10636
+    },
+    {
+      "file": "brands/guangsuyun/plans-coupon/index.md",
+      "pureCjkChars": 10507
+    },
+    {
+      "file": "ranking/iepl-iplc/index.md",
+      "pureCjkChars": 10443
+    },
+    {
+      "file": "clients/platform-macos/index.md",
+      "pureCjkChars": 10438
+    },
+    {
+      "file": "clients/platform-windows/index.md",
+      "pureCjkChars": 10434
+    },
+    {
+      "file": "scenarios/ai-office/index.md",
+      "pureCjkChars": 10424
+    },
+    {
+      "file": "brands/guangsuyun/vs-competitors/index.md",
+      "pureCjkChars": 10418
+    },
+    {
+      "file": "ranking/yearly-onetime/index.md",
+      "pureCjkChars": 10393
+    },
+    {
+      "file": "clients/index.md",
+      "pureCjkChars": 10386
+    },
+    {
+      "file": "performance/guangsuyun-lab/index.md",
+      "pureCjkChars": 10346
+    },
+    {
+      "file": "clients/platform-router-linux/index.md",
+      "pureCjkChars": 10330
+    },
+    {
+      "file": "scenarios/streaming-crossborder/index.md",
+      "pureCjkChars": 10326
+    },
+    {
+      "file": "brands/guangsuyun/index.md",
+      "pureCjkChars": 10074
+    },
+    {
+      "file": "guides/clash-subscription/index.md",
+      "pureCjkChars": 9537
+    }
+  ],
+  "top15ByLength": [
+    {
+      "file": "resources/index.md",
+      "pureCjkChars": 13054
+    },
+    {
+      "file": "troubleshooting/index.md",
+      "pureCjkChars": 12073
+    },
+    {
+      "file": "tools/index.md",
+      "pureCjkChars": 12058
+    },
+    {
+      "file": "performance/methodology/index.md",
+      "pureCjkChars": 12052
+    },
+    {
+      "file": "ranking/index.md",
+      "pureCjkChars": 11082
+    },
+    {
+      "file": "brands/index.md",
+      "pureCjkChars": 11077
+    },
+    {
+      "file": "risks/vpn-vs-proxy/index.md",
+      "pureCjkChars": 11036
+    },
+    {
+      "file": "ranking/high-traffic/index.md",
+      "pureCjkChars": 11027
+    },
+    {
+      "file": "scenarios/index.md",
+      "pureCjkChars": 11015
+    },
+    {
+      "file": "ranking/budget/index.md",
+      "pureCjkChars": 10894
+    },
+    {
+      "file": "knowledge/index.md",
+      "pureCjkChars": 10870
+    },
+    {
+      "file": "risks/index.md",
+      "pureCjkChars": 10834
+    },
+    {
+      "file": "performance/index.md",
+      "pureCjkChars": 10827
+    },
+    {
+      "file": "plans/index.md",
+      "pureCjkChars": 10816
+    },
+    {
+      "file": "guides/index.md",
+      "pureCjkChars": 10777
+    }
+  ],
+  "errorCount": 0,
+  "errors": []
+}

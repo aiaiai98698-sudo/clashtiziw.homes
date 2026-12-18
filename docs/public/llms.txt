@@ -1,0 +1,39 @@
+# clash梯子王 (clashtiziw.homes)
+> 紧凑型中文网络订阅榜单研究工作台：收录 34 家机场品牌档案、251 条统一口径套餐数据、24 张保留原始时间戳与异常值的实测截图、28 款 Clash/Mihomo/sing-box 客户端百科与 12 款纯前端免费消费决策工具。唯一商业主推品牌为光速云；商业展示与客观价格、独立实测数据严格分离；全站不含 AI 短剧及 AI 漫剧内容。
+
+## 数据口径与治理原则
+- 事实分层：区分“实测截图（保留异常节点与时间戳）”“品牌资料/用户提供资料”“历史归档记录”与“尚未实测/待核实”。
+- 价格口径：月付实付、年付总价与折合月价严格分开；缺失实付总额的 12 家入门资料品牌绝不反向推算总额。
+- 商业披露：推广链接均以 sponsored/nofollow 标注，唯一主推品牌为光速云（2020年运营、极速版 ¥25/月 168GB、定制版 ¥680/月 500GB、轻量版 ¥99/年 69GB/月、致敬斯诺克147 ¥147/次 247GB、优惠码 AMM）。
+
+## 核心专题支柱（万字级研究）
+- [研究工作台首页](https://clashtiziw.homes/)
+- [2026–2027 综合机场排行榜总论](https://clashtiziw.homes/ranking/)
+- [性价比与低价机场推荐](https://clashtiziw.homes/ranking/budget/)
+- [IEPL / IPLC 专线机场榜](https://clashtiziw.homes/ranking/iepl-iplc/)
+- [年付与不限时流量专题](https://clashtiziw.homes/ranking/yearly-onetime/)
+- [大流量与老牌机场档案](https://clashtiziw.homes/ranking/high-traffic/)
+- [Clash 梯子推荐与订阅兼容全解](https://clashtiziw.homes/clash/)
+- [34 家机场品牌研究总库](https://clashtiziw.homes/brands/)
+- [光速云万字深度评测](https://clashtiziw.homes/brands/guangsuyun/)
+- [光速云套餐价格与优惠码 AMM](https://clashtiziw.homes/brands/guangsuyun/plans-coupon/)
+- [光速云同类品牌横向对比](https://clashtiziw.homes/brands/guangsuyun/vs-competitors/)
+- [全库 251 条套餐价格数据库](https://clashtiziw.homes/plans/)
+- [月付、年付与一次性单位成本研究](https://clashtiziw.homes/plans/cost-analysis/)
+- [24 张原始实测截图证据库](https://clashtiziw.homes/performance/)
+- [光速云三网测速与 70 节点解锁实录](https://clashtiziw.homes/performance/guangsuyun-lab/)
+- [测速方法论与统计口径](https://clashtiziw.homes/performance/methodology/)
+- [28 款代理客户端兼容矩阵](https://clashtiziw.homes/clients/)
+- [AI 办公与 31 款 AI 工具档案](https://clashtiziw.homes/scenarios/ai-office/)
+- [流媒体与跨境电商网络条件](https://clashtiziw.homes/scenarios/streaming-crossborder/)
+- [网络线路与代理协议百科](https://clashtiziw.homes/knowledge/)
+- [Clash 订阅与分流教程中心](https://clashtiziw.homes/guides/)
+- [网络代理故障诊断中心](https://clashtiziw.homes/troubleshooting/)
+- [机场风险情报与避坑指南](https://clashtiziw.homes/risks/)
+- [12 款免费消费决策工具台](https://clashtiziw.homes/tools/)
+- [36 项合法免费实用资源库](https://clashtiziw.homes/resources/)
+
+## 机器可读索引
+- [XML Sitemap](https://clashtiziw.homes/sitemap.xml)
+- [RSS Feed](https://clashtiziw.homes/rss.xml)
+- [HTML 网站地图](https://clashtiziw.homes/sitemap/)

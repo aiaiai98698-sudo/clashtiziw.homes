@@ -1,0 +1,2916 @@
+{
+  "entities": [
+    {
+      "entityId": "guangsuyun",
+      "type": "brand",
+      "name": "光速云",
+      "url": "/brands/guangsuyun/"
+    },
+    {
+      "entityId": "twilight",
+      "type": "brand",
+      "name": "暮光加速",
+      "url": "/brands/twilight/"
+    },
+    {
+      "entityId": "flycat",
+      "type": "brand",
+      "name": "飞猫云",
+      "url": "/brands/flycat/"
+    },
+    {
+      "entityId": "breezenet",
+      "type": "brand",
+      "name": "微风网络",
+      "url": "/brands/breezenet/"
+    },
+    {
+      "entityId": "dalaoyun",
+      "type": "brand",
+      "name": "大佬云",
+      "url": "/brands/dalaoyun/"
+    },
+    {
+      "entityId": "xingdaomeng",
+      "type": "brand",
+      "name": "星岛梦",
+      "url": "/brands/xingdaomeng/"
+    },
+    {
+      "entityId": "jilianyun",
+      "type": "brand",
+      "name": "极连云",
+      "url": "/brands/jilianyun/"
+    },
+    {
+      "entityId": "speedworld",
+      "type": "brand",
+      "name": "速界",
+      "url": "/brands/speedworld/"
+    },
+    {
+      "entityId": "invisible",
+      "type": "brand",
+      "name": "隐形人",
+      "url": "/brands/invisible/"
+    },
+    {
+      "entityId": "u1s1",
+      "type": "brand",
+      "name": "U1S1",
+      "url": "/brands/u1s1/"
+    },
+    {
+      "entityId": "weitu",
+      "type": "brand",
+      "name": "唯兔云",
+      "url": "/brands/weitu/"
+    },
+    {
+      "entityId": "guangnianti",
+      "type": "brand",
+      "name": "光年梯",
+      "url": "/brands/guangnianti/"
+    },
+    {
+      "entityId": "kuaili",
+      "type": "brand",
+      "name": "快狸",
+      "url": "/brands/kuaili/"
+    },
+    {
+      "entityId": "ermaoyun",
+      "type": "brand",
+      "name": "二猫云",
+      "url": "/brands/ermaoyun/"
+    },
+    {
+      "entityId": "roxi",
+      "type": "brand",
+      "name": "Roxi",
+      "url": "/brands/roxi/"
+    },
+    {
+      "entityId": "xiaoming-cloud",
+      "type": "brand",
+      "name": "小明 Cloud",
+      "url": "/brands/xiaoming-cloud/"
+    },
+    {
+      "entityId": "worryfree",
+      "type": "brand",
+      "name": "无忧链接",
+      "url": "/brands/worryfree/"
+    },
+    {
+      "entityId": "firefly",
+      "type": "brand",
+      "name": "Firefly",
+      "url": "/brands/firefly/"
+    },
+    {
+      "entityId": "yuzoucloud",
+      "type": "brand",
+      "name": "宇宙云",
+      "url": "/brands/yuzoucloud/"
+    },
+    {
+      "entityId": "civetnet",
+      "type": "brand",
+      "name": "灵猫网络",
+      "url": "/brands/civetnet/"
+    },
+    {
+      "entityId": "yifanyun",
+      "type": "brand",
+      "name": "一翻云",
+      "url": "/brands/yifanyun/"
+    },
+    {
+      "entityId": "sogoyun",
+      "type": "brand",
+      "name": "SOGO云",
+      "url": "/brands/sogoyun/"
+    },
+    {
+      "entityId": "kexinyun",
+      "type": "brand",
+      "name": "可信云",
+      "url": "/brands/kexinyun/"
+    },
+    {
+      "entityId": "flashleap",
+      "type": "brand",
+      "name": "闪跃",
+      "url": "/brands/flashleap/"
+    },
+    {
+      "entityId": "globalcloud",
+      "type": "brand",
+      "name": "全球云",
+      "url": "/brands/globalcloud/"
+    },
+    {
+      "entityId": "shandianshu",
+      "type": "brand",
+      "name": "闪电鼠",
+      "url": "/brands/shandianshu/"
+    },
+    {
+      "entityId": "yunjiexian",
+      "type": "brand",
+      "name": "云界线",
+      "url": "/brands/yunjiexian/"
+    },
+    {
+      "entityId": "liulianyun",
+      "type": "brand",
+      "name": "榴莲云",
+      "url": "/brands/liulianyun/"
+    },
+    {
+      "entityId": "shenxing",
+      "type": "brand",
+      "name": "神行加速",
+      "url": "/brands/shenxing/"
+    },
+    {
+      "entityId": "huanqiuti",
+      "type": "brand",
+      "name": "环球梯",
+      "url": "/brands/huanqiuti/"
+    },
+    {
+      "entityId": "tiziyun",
+      "type": "brand",
+      "name": "梯子云",
+      "url": "/brands/tiziyun/"
+    },
+    {
+      "entityId": "lingdongcloud",
+      "type": "brand",
+      "name": "灵动云",
+      "url": "/brands/lingdongcloud/"
+    },
+    {
+      "entityId": "wavenet",
+      "type": "brand",
+      "name": "浪网",
+      "url": "/brands/wavenet/"
+    },
+    {
+      "entityId": "edgenova",
+      "type": "brand",
+      "name": "边缘节点",
+      "url": "/brands/edgenova/"
+    },
+    {
+      "entityId": "clash-verge-rev",
+      "type": "client",
+      "name": "Clash Verge Rev",
+      "url": "/clients/clash-verge-rev/"
+    },
+    {
+      "entityId": "v2rayn",
+      "type": "client",
+      "name": "v2rayN",
+      "url": "/clients/v2rayn/"
+    },
+    {
+      "entityId": "flclash",
+      "type": "client",
+      "name": "FlClash",
+      "url": "/clients/flclash/"
+    },
+    {
+      "entityId": "clash-nyanpasu",
+      "type": "client",
+      "name": "Clash Nyanpasu",
+      "url": "/clients/clash-nyanpasu/"
+    },
+    {
+      "entityId": "hiddify",
+      "type": "client",
+      "name": "Hiddify",
+      "url": "/clients/hiddify/"
+    },
+    {
+      "entityId": "karing",
+      "type": "client",
+      "name": "Karing",
+      "url": "/clients/karing/"
+    },
+    {
+      "entityId": "clash-mi",
+      "type": "client",
+      "name": "Clash Mi",
+      "url": "/clients/clash-mi/"
+    },
+    {
+      "entityId": "clash-party",
+      "type": "client",
+      "name": "Clash Party",
+      "url": "/clients/clash-party/"
+    },
+    {
+      "entityId": "v2rayng",
+      "type": "client",
+      "name": "v2rayNG",
+      "url": "/clients/v2rayng/"
+    },
+    {
+      "entityId": "clash-meta-for-android",
+      "type": "client",
+      "name": "Clash Meta for Android",
+      "url": "/clients/clash-meta-for-android/"
+    },
+    {
+      "entityId": "nekobox-android",
+      "type": "client",
+      "name": "NekoBox for Android",
+      "url": "/clients/nekobox-android/"
+    },
+    {
+      "entityId": "sing-box-android",
+      "type": "client",
+      "name": "sing-box for Android",
+      "url": "/clients/sing-box-android/"
+    },
+    {
+      "entityId": "shadowrocket",
+      "type": "client",
+      "name": "Shadowrocket",
+      "url": "/clients/shadowrocket/"
+    },
+    {
+      "entityId": "stash",
+      "type": "client",
+      "name": "Stash",
+      "url": "/clients/stash/"
+    },
+    {
+      "entityId": "quantumult-x",
+      "type": "client",
+      "name": "Quantumult X",
+      "url": "/clients/quantumult-x/"
+    },
+    {
+      "entityId": "surge-ios",
+      "type": "client",
+      "name": "Surge 5",
+      "url": "/clients/surge-ios/"
+    },
+    {
+      "entityId": "sing-box-ios",
+      "type": "client",
+      "name": "sing-box for iOS",
+      "url": "/clients/sing-box-ios/"
+    },
+    {
+      "entityId": "streisand",
+      "type": "client",
+      "name": "Streisand",
+      "url": "/clients/streisand/"
+    },
+    {
+      "entityId": "potatso",
+      "type": "client",
+      "name": "Potatso",
+      "url": "/clients/potatso/"
+    },
+    {
+      "entityId": "oneclick",
+      "type": "client",
+      "name": "OneClick",
+      "url": "/clients/oneclick/"
+    },
+    {
+      "entityId": "surge-mac",
+      "type": "client",
+      "name": "Surge Mac",
+      "url": "/clients/surge-mac/"
+    },
+    {
+      "entityId": "sing-box-macos",
+      "type": "client",
+      "name": "sing-box for macOS",
+      "url": "/clients/sing-box-macos/"
+    },
+    {
+      "entityId": "v2raya",
+      "type": "client",
+      "name": "v2rayA",
+      "url": "/clients/v2raya/"
+    },
+    {
+      "entityId": "sing-box-desktop",
+      "type": "client",
+      "name": "sing-box for Desktop",
+      "url": "/clients/sing-box-desktop/"
+    },
+    {
+      "entityId": "openclash",
+      "type": "client",
+      "name": "OpenClash",
+      "url": "/clients/openclash/"
+    },
+    {
+      "entityId": "passwall2",
+      "type": "client",
+      "name": "PassWall2",
+      "url": "/clients/passwall2/"
+    },
+    {
+      "entityId": "nikki",
+      "type": "client",
+      "name": "Nikki",
+      "url": "/clients/nikki/"
+    },
+    {
+      "entityId": "homeproxy",
+      "type": "client",
+      "name": "HomeProxy",
+      "url": "/clients/homeproxy/"
+    },
+    {
+      "entityId": "ai-chatgpt",
+      "type": "ai_tool",
+      "name": "ChatGPT",
+      "url": "/scenarios/ai-office/"
+    },
+    {
+      "entityId": "ai-claude",
+      "type": "ai_tool",
+      "name": "Claude",
+      "url": "/scenarios/ai-office/"
+    },
+    {
+      "entityId": "ai-gemini",
+      "type": "ai_tool",
+      "name": "Gemini",
+      "url": "/scenarios/ai-office/"
+    },
+    {
+      "entityId": "ai-grok",
+      "type": "ai_tool",
+      "name": "Grok",
+      "url": "/scenarios/ai-office/"
+    },
+    {
+      "entityId": "ai-deepseek",
+      "type": "ai_tool",
+      "name": "DeepSeek",
+      "url": "/scenarios/ai-office/"
+    },
+    {
+      "entityId": "ai-kimi",
+      "type": "ai_tool",
+      "name": "Kimi",
+      "url": "/scenarios/ai-office/"
+    },
+    {
+      "entityId": "ai-qwen",
+      "type": "ai_tool",
+      "name": "千问（Qwen）",
+      "url": "/scenarios/ai-office/"
+    },
+    {
+      "entityId": "ai-doubao",
+      "type": "ai_tool",
+      "name": "豆包",
+      "url": "/scenarios/ai-office/"
+    },
+    {
+      "entityId": "ai-yuanbao",
+      "type": "ai_tool",
+      "name": "腾讯元宝",
+      "url": "/scenarios/ai-office/"
+    },
+    {
+      "entityId": "ai-microsoft-copilot",
+      "type": "ai_tool",
+      "name": "Microsoft Copilot",
+      "url": "/scenarios/ai-office/"
+    },
+    {
+      "entityId": "ai-codex",
+      "type": "ai_tool",
+      "name": "OpenAI Codex",
+      "url": "/scenarios/ai-office/"
+    },
+    {
+      "entityId": "ai-antigravity",
+      "type": "ai_tool",
+      "name": "Google Antigravity",
+      "url": "/scenarios/ai-office/"
+    },
+    {
+      "entityId": "ai-claude-code",
+      "type": "ai_tool",
+      "name": "Claude Code",
+      "url": "/scenarios/ai-office/"
+    },
+    {
+      "entityId": "ai-cursor",
+      "type": "ai_tool",
+      "name": "Cursor",
+      "url": "/scenarios/ai-office/"
+    },
+    {
+      "entityId": "ai-github-copilot",
+      "type": "ai_tool",
+      "name": "GitHub Copilot",
+      "url": "/scenarios/ai-office/"
+    },
+    {
+      "entityId": "ai-devin-desktop",
+      "type": "ai_tool",
+      "name": "Devin Desktop（原Windsurf）",
+      "url": "/scenarios/ai-office/"
+    },
+    {
+      "entityId": "ai-google-ai-studio",
+      "type": "ai_tool",
+      "name": "Google AI Studio",
+      "url": "/scenarios/ai-office/"
+    },
+    {
+      "entityId": "ai-perplexity",
+      "type": "ai_tool",
+      "name": "Perplexity",
+      "url": "/scenarios/ai-office/"
+    },
+    {
+      "entityId": "ai-notebooklm",
+      "type": "ai_tool",
+      "name": "Gemini Notebook（原NotebookLM）",
+      "url": "/scenarios/ai-office/"
+    },
+    {
+      "entityId": "ai-elicit",
+      "type": "ai_tool",
+      "name": "Elicit",
+      "url": "/scenarios/ai-office/"
+    },
+    {
+      "entityId": "ai-consensus",
+      "type": "ai_tool",
+      "name": "Consensus",
+      "url": "/scenarios/ai-office/"
+    },
+    {
+      "entityId": "ai-notion-ai",
+      "type": "ai_tool",
+      "name": "Notion AI",
+      "url": "/scenarios/ai-office/"
+    },
+    {
+      "entityId": "ai-gamma",
+      "type": "ai_tool",
+      "name": "Gamma",
+      "url": "/scenarios/ai-office/"
+    },
+    {
+      "entityId": "ai-deepl",
+      "type": "ai_tool",
+      "name": "DeepL",
+      "url": "/scenarios/ai-office/"
+    },
+    {
+      "entityId": "ai-grammarly",
+      "type": "ai_tool",
+      "name": "Grammarly",
+      "url": "/scenarios/ai-office/"
+    },
+    {
+      "entityId": "ai-ollama",
+      "type": "ai_tool",
+      "name": "Ollama",
+      "url": "/scenarios/ai-office/"
+    },
+    {
+      "entityId": "ai-lm-studio",
+      "type": "ai_tool",
+      "name": "LM Studio",
+      "url": "/scenarios/ai-office/"
+    },
+    {
+      "entityId": "ai-hugging-face",
+      "type": "ai_tool",
+      "name": "Hugging Face",
+      "url": "/scenarios/ai-office/"
+    },
+    {
+      "entityId": "ai-openrouter",
+      "type": "ai_tool",
+      "name": "OpenRouter",
+      "url": "/scenarios/ai-office/"
+    },
+    {
+      "entityId": "ai-dify",
+      "type": "ai_tool",
+      "name": "Dify",
+      "url": "/scenarios/ai-office/"
+    },
+    {
+      "entityId": "ai-n8n",
+      "type": "ai_tool",
+      "name": "n8n",
+      "url": "/scenarios/ai-office/"
+    },
+    {
+      "entityId": "cloudflare-speed-test",
+      "type": "free_resource",
+      "name": "Cloudflare Speed Test",
+      "url": "/resources/"
+    },
+    {
+      "entityId": "fast-com",
+      "type": "free_resource",
+      "name": "FAST.com",
+      "url": "/resources/"
+    },
+    {
+      "entityId": "google-public-dns",
+      "type": "free_resource",
+      "name": "Google Public DNS",
+      "url": "/resources/"
+    },
+    {
+      "entityId": "ripestat",
+      "type": "free_resource",
+      "name": "RIPEstat",
+      "url": "/resources/"
+    },
+    {
+      "entityId": "proton-vpn-free",
+      "type": "free_resource",
+      "name": "Proton VPN Free",
+      "url": "/resources/"
+    },
+    {
+      "entityId": "windscribe-free",
+      "type": "free_resource",
+      "name": "Windscribe Free",
+      "url": "/resources/"
+    },
+    {
+      "entityId": "google-search-console",
+      "type": "free_resource",
+      "name": "Google Search Console",
+      "url": "/resources/"
+    },
+    {
+      "entityId": "bing-webmaster-tools",
+      "type": "free_resource",
+      "name": "Bing Webmaster Tools",
+      "url": "/resources/"
+    },
+    {
+      "entityId": "pagespeed-insights",
+      "type": "free_resource",
+      "name": "PageSpeed Insights",
+      "url": "/resources/"
+    },
+    {
+      "entityId": "rich-results-test",
+      "type": "free_resource",
+      "name": "Rich Results Test",
+      "url": "/resources/"
+    },
+    {
+      "entityId": "schema-validator",
+      "type": "free_resource",
+      "name": "Schema Markup Validator",
+      "url": "/resources/"
+    },
+    {
+      "entityId": "w3c-validator",
+      "type": "free_resource",
+      "name": "W3C Markup Validator",
+      "url": "/resources/"
+    },
+    {
+      "entityId": "github",
+      "type": "free_resource",
+      "name": "GitHub",
+      "url": "/resources/"
+    },
+    {
+      "entityId": "github-pages",
+      "type": "free_resource",
+      "name": "GitHub Pages",
+      "url": "/resources/"
+    },
+    {
+      "entityId": "cloudflare-pages",
+      "type": "free_resource",
+      "name": "Cloudflare Pages",
+      "url": "/resources/"
+    },
+    {
+      "entityId": "astro",
+      "type": "free_resource",
+      "name": "Astro",
+      "url": "/resources/"
+    },
+    {
+      "entityId": "vitepress",
+      "type": "free_resource",
+      "name": "VitePress",
+      "url": "/resources/"
+    },
+    {
+      "entityId": "pagefind",
+      "type": "free_resource",
+      "name": "Pagefind",
+      "url": "/resources/"
+    },
+    {
+      "entityId": "pdf24",
+      "type": "free_resource",
+      "name": "PDF24 Tools",
+      "url": "/resources/"
+    },
+    {
+      "entityId": "squoosh",
+      "type": "free_resource",
+      "name": "Squoosh",
+      "url": "/resources/"
+    },
+    {
+      "entityId": "photopea",
+      "type": "free_resource",
+      "name": "Photopea",
+      "url": "/resources/"
+    },
+    {
+      "entityId": "drawio",
+      "type": "free_resource",
+      "name": "diagrams.net / draw.io",
+      "url": "/resources/"
+    },
+    {
+      "entityId": "excalidraw",
+      "type": "free_resource",
+      "name": "Excalidraw",
+      "url": "/resources/"
+    },
+    {
+      "entityId": "libreoffice",
+      "type": "free_resource",
+      "name": "LibreOffice",
+      "url": "/resources/"
+    },
+    {
+      "entityId": "7zip",
+      "type": "free_resource",
+      "name": "7-Zip",
+      "url": "/resources/"
+    },
+    {
+      "entityId": "vlc",
+      "type": "free_resource",
+      "name": "VLC media player",
+      "url": "/resources/"
+    },
+    {
+      "entityId": "obs",
+      "type": "free_resource",
+      "name": "OBS Studio",
+      "url": "/resources/"
+    },
+    {
+      "entityId": "gimp",
+      "type": "free_resource",
+      "name": "GIMP",
+      "url": "/resources/"
+    },
+    {
+      "entityId": "inkscape",
+      "type": "free_resource",
+      "name": "Inkscape",
+      "url": "/resources/"
+    },
+    {
+      "entityId": "audacity",
+      "type": "free_resource",
+      "name": "Audacity",
+      "url": "/resources/"
+    },
+    {
+      "entityId": "chatgpt-free",
+      "type": "free_resource",
+      "name": "ChatGPT Free",
+      "url": "/resources/"
+    },
+    {
+      "entityId": "claude-free",
+      "type": "free_resource",
+      "name": "Claude Free",
+      "url": "/resources/"
+    },
+    {
+      "entityId": "gemini-free",
+      "type": "free_resource",
+      "name": "Gemini",
+      "url": "/resources/"
+    },
+    {
+      "entityId": "perplexity-free",
+      "type": "free_resource",
+      "name": "Perplexity",
+      "url": "/resources/"
+    },
+    {
+      "entityId": "ollama",
+      "type": "free_resource",
+      "name": "Ollama",
+      "url": "/resources/"
+    },
+    {
+      "entityId": "lm-studio",
+      "type": "free_resource",
+      "name": "LM Studio",
+      "url": "/resources/"
+    }
+  ],
+  "relationships": [
+    {
+      "from": "guangsuyun",
+      "relation": "uses_protocol",
+      "to": "VLESS",
+      "source": "推广机场品牌清单 V2.2；主推光速云品牌信息"
+    },
+    {
+      "from": "guangsuyun",
+      "relation": "uses_route",
+      "to": "IEPL",
+      "source": "推广机场品牌清单 V2.2；主推光速云品牌信息"
+    },
+    {
+      "from": "guangsuyun",
+      "relation": "uses_route",
+      "to": "IPLC",
+      "source": "推广机场品牌清单 V2.2；主推光速云品牌信息"
+    },
+    {
+      "from": "guangsuyun",
+      "relation": "uses_route",
+      "to": "企业级内网专线",
+      "source": "推广机场品牌清单 V2.2；主推光速云品牌信息"
+    },
+    {
+      "from": "guangsuyun",
+      "relation": "uses_route",
+      "to": "专线",
+      "source": "推广机场品牌清单 V2.2；主推光速云品牌信息"
+    },
+    {
+      "from": "guangsuyun",
+      "relation": "covers_region",
+      "to": "香港",
+      "source": "推广机场品牌清单 V2.2；主推光速云品牌信息"
+    },
+    {
+      "from": "guangsuyun",
+      "relation": "covers_region",
+      "to": "台湾",
+      "source": "推广机场品牌清单 V2.2；主推光速云品牌信息"
+    },
+    {
+      "from": "guangsuyun",
+      "relation": "covers_region",
+      "to": "日本",
+      "source": "推广机场品牌清单 V2.2；主推光速云品牌信息"
+    },
+    {
+      "from": "guangsuyun",
+      "relation": "covers_region",
+      "to": "新加坡",
+      "source": "推广机场品牌清单 V2.2；主推光速云品牌信息"
+    },
+    {
+      "from": "guangsuyun",
+      "relation": "covers_region",
+      "to": "美国",
+      "source": "推广机场品牌清单 V2.2；主推光速云品牌信息"
+    },
+    {
+      "from": "guangsuyun",
+      "relation": "covers_region",
+      "to": "英国",
+      "source": "推广机场品牌清单 V2.2；主推光速云品牌信息"
+    },
+    {
+      "from": "guangsuyun",
+      "relation": "covers_region",
+      "to": "德国",
+      "source": "推广机场品牌清单 V2.2；主推光速云品牌信息"
+    },
+    {
+      "from": "guangsuyun",
+      "relation": "covers_region",
+      "to": "法国",
+      "source": "推广机场品牌清单 V2.2；主推光速云品牌信息"
+    },
+    {
+      "from": "guangsuyun",
+      "relation": "covers_region",
+      "to": "马来西亚",
+      "source": "推广机场品牌清单 V2.2；主推光速云品牌信息"
+    },
+    {
+      "from": "guangsuyun",
+      "relation": "covers_region",
+      "to": "土耳其",
+      "source": "推广机场品牌清单 V2.2；主推光速云品牌信息"
+    },
+    {
+      "from": "guangsuyun",
+      "relation": "covers_region",
+      "to": "泰国",
+      "source": "推广机场品牌清单 V2.2；主推光速云品牌信息"
+    },
+    {
+      "from": "guangsuyun",
+      "relation": "covers_region",
+      "to": "巴西",
+      "source": "推广机场品牌清单 V2.2；主推光速云品牌信息"
+    },
+    {
+      "from": "guangsuyun",
+      "relation": "has_evidence",
+      "to": "ev-guangsuyun-speed-20260811",
+      "source": "原始截图归档"
+    },
+    {
+      "from": "guangsuyun",
+      "relation": "has_evidence",
+      "to": "ev-guangsuyun-telecom-20260819",
+      "source": "原始截图归档"
+    },
+    {
+      "from": "guangsuyun",
+      "relation": "has_evidence",
+      "to": "ev-guangsuyun-cmcc-20260819",
+      "source": "原始截图归档"
+    },
+    {
+      "from": "guangsuyun",
+      "relation": "has_evidence",
+      "to": "ev-guangsuyun-unicom-20260819",
+      "source": "原始截图归档"
+    },
+    {
+      "from": "guangsuyun",
+      "relation": "has_evidence",
+      "to": "ev-guangsuyun-vless-unlock-20260819",
+      "source": "原始截图归档"
+    },
+    {
+      "from": "guangsuyun",
+      "relation": "has_evidence",
+      "to": "ev-guangsuyun-vless-speed-20260819",
+      "source": "原始截图归档"
+    },
+    {
+      "from": "twilight",
+      "relation": "uses_route",
+      "to": "BGP",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "twilight",
+      "relation": "uses_route",
+      "to": "专线",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "twilight",
+      "relation": "covers_region",
+      "to": "香港",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "twilight",
+      "relation": "covers_region",
+      "to": "台湾",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "twilight",
+      "relation": "covers_region",
+      "to": "日本",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "twilight",
+      "relation": "covers_region",
+      "to": "新加坡",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "twilight",
+      "relation": "covers_region",
+      "to": "美国",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "flycat",
+      "relation": "covers_region",
+      "to": "香港",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "flycat",
+      "relation": "covers_region",
+      "to": "台湾",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "flycat",
+      "relation": "covers_region",
+      "to": "日本",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "flycat",
+      "relation": "covers_region",
+      "to": "新加坡",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "flycat",
+      "relation": "covers_region",
+      "to": "美国",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "flycat",
+      "relation": "has_evidence",
+      "to": "ev-flycat-speed-20260811",
+      "source": "原始截图归档"
+    },
+    {
+      "from": "breezenet",
+      "relation": "uses_protocol",
+      "to": "VLESS",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "breezenet",
+      "relation": "uses_route",
+      "to": "IEPL",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "breezenet",
+      "relation": "uses_route",
+      "to": "专线",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "breezenet",
+      "relation": "covers_region",
+      "to": "香港",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "breezenet",
+      "relation": "covers_region",
+      "to": "台湾",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "breezenet",
+      "relation": "covers_region",
+      "to": "日本",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "breezenet",
+      "relation": "covers_region",
+      "to": "新加坡",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "breezenet",
+      "relation": "covers_region",
+      "to": "美国",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "breezenet",
+      "relation": "has_evidence",
+      "to": "ev-breezenet-speed-20260719",
+      "source": "原始截图归档"
+    },
+    {
+      "from": "dalaoyun",
+      "relation": "uses_protocol",
+      "to": "VLESS",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "dalaoyun",
+      "relation": "uses_route",
+      "to": "IEPL",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "dalaoyun",
+      "relation": "uses_route",
+      "to": "专线",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "xingdaomeng",
+      "relation": "uses_route",
+      "to": "IEPL",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "xingdaomeng",
+      "relation": "uses_route",
+      "to": "专线",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "xingdaomeng",
+      "relation": "covers_region",
+      "to": "香港",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "xingdaomeng",
+      "relation": "covers_region",
+      "to": "台湾",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "xingdaomeng",
+      "relation": "covers_region",
+      "to": "日本",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "xingdaomeng",
+      "relation": "covers_region",
+      "to": "新加坡",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "xingdaomeng",
+      "relation": "covers_region",
+      "to": "美国",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "xingdaomeng",
+      "relation": "covers_region",
+      "to": "韩国",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "xingdaomeng",
+      "relation": "has_evidence",
+      "to": "ev-xingdaomeng-speed-20260811",
+      "source": "原始截图归档"
+    },
+    {
+      "from": "jilianyun",
+      "relation": "uses_route",
+      "to": "IEPL",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "jilianyun",
+      "relation": "uses_route",
+      "to": "专线",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "jilianyun",
+      "relation": "has_evidence",
+      "to": "ev-jilianyun-speed-20260811",
+      "source": "原始截图归档"
+    },
+    {
+      "from": "speedworld",
+      "relation": "uses_protocol",
+      "to": "VLESS",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "speedworld",
+      "relation": "uses_route",
+      "to": "IEPL",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "speedworld",
+      "relation": "uses_route",
+      "to": "专线",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "speedworld",
+      "relation": "has_evidence",
+      "to": "ev-speedworld-speed-20260811",
+      "source": "原始截图归档"
+    },
+    {
+      "from": "invisible",
+      "relation": "uses_route",
+      "to": "IPLC",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "invisible",
+      "relation": "uses_route",
+      "to": "直连",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "invisible",
+      "relation": "uses_route",
+      "to": "专线",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "invisible",
+      "relation": "covers_region",
+      "to": "香港",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "invisible",
+      "relation": "covers_region",
+      "to": "台湾",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "invisible",
+      "relation": "covers_region",
+      "to": "日本",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "invisible",
+      "relation": "covers_region",
+      "to": "新加坡",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "invisible",
+      "relation": "covers_region",
+      "to": "美国",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "u1s1",
+      "relation": "uses_route",
+      "to": "IPLC",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "u1s1",
+      "relation": "uses_route",
+      "to": "专线",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "u1s1",
+      "relation": "covers_region",
+      "to": "香港",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "u1s1",
+      "relation": "covers_region",
+      "to": "台湾",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "u1s1",
+      "relation": "covers_region",
+      "to": "日本",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "u1s1",
+      "relation": "covers_region",
+      "to": "新加坡",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "u1s1",
+      "relation": "covers_region",
+      "to": "美国",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "u1s1",
+      "relation": "has_evidence",
+      "to": "ev-u1s1-speed-20260811",
+      "source": "原始截图归档"
+    },
+    {
+      "from": "weitu",
+      "relation": "uses_protocol",
+      "to": "Trojan",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "weitu",
+      "relation": "uses_route",
+      "to": "IPLC",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "weitu",
+      "relation": "uses_route",
+      "to": "专线",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "weitu",
+      "relation": "covers_region",
+      "to": "香港",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "weitu",
+      "relation": "covers_region",
+      "to": "台湾",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "weitu",
+      "relation": "covers_region",
+      "to": "日本",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "weitu",
+      "relation": "covers_region",
+      "to": "新加坡",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "weitu",
+      "relation": "covers_region",
+      "to": "美国",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "weitu",
+      "relation": "has_evidence",
+      "to": "ev-weitu-speed-20260811",
+      "source": "原始截图归档"
+    },
+    {
+      "from": "guangnianti",
+      "relation": "uses_protocol",
+      "to": "VLESS",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "guangnianti",
+      "relation": "uses_route",
+      "to": "IEPL",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "guangnianti",
+      "relation": "uses_route",
+      "to": "专线",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "guangnianti",
+      "relation": "has_evidence",
+      "to": "ev-guangnianti-speed-20260811",
+      "source": "原始截图归档"
+    },
+    {
+      "from": "kuaili",
+      "relation": "uses_protocol",
+      "to": "VLESS",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "kuaili",
+      "relation": "uses_route",
+      "to": "专线",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "kuaili",
+      "relation": "covers_region",
+      "to": "香港",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "kuaili",
+      "relation": "covers_region",
+      "to": "台湾",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "kuaili",
+      "relation": "covers_region",
+      "to": "日本",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "kuaili",
+      "relation": "covers_region",
+      "to": "新加坡",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "kuaili",
+      "relation": "covers_region",
+      "to": "美国",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "kuaili",
+      "relation": "covers_region",
+      "to": "德国",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "kuaili",
+      "relation": "covers_region",
+      "to": "马来西亚",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "kuaili",
+      "relation": "covers_region",
+      "to": "泰国",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "kuaili",
+      "relation": "has_evidence",
+      "to": "ev-kuaili-speed-20260811",
+      "source": "原始截图归档"
+    },
+    {
+      "from": "ermaoyun",
+      "relation": "uses_protocol",
+      "to": "VLESS",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "ermaoyun",
+      "relation": "uses_route",
+      "to": "IEPL",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "ermaoyun",
+      "relation": "uses_route",
+      "to": "专线",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "ermaoyun",
+      "relation": "covers_region",
+      "to": "香港",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "ermaoyun",
+      "relation": "covers_region",
+      "to": "台湾",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "ermaoyun",
+      "relation": "covers_region",
+      "to": "日本",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "ermaoyun",
+      "relation": "covers_region",
+      "to": "新加坡",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "ermaoyun",
+      "relation": "covers_region",
+      "to": "美国",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "ermaoyun",
+      "relation": "has_evidence",
+      "to": "ev-ermaoyun-speed-20260811",
+      "source": "原始截图归档"
+    },
+    {
+      "from": "roxi",
+      "relation": "uses_route",
+      "to": "IEPL",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "roxi",
+      "relation": "uses_route",
+      "to": "专线",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "xiaoming-cloud",
+      "relation": "uses_protocol",
+      "to": "VLESS",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "xiaoming-cloud",
+      "relation": "uses_route",
+      "to": "专线",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "xiaoming-cloud",
+      "relation": "covers_region",
+      "to": "香港",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "xiaoming-cloud",
+      "relation": "covers_region",
+      "to": "台湾",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "xiaoming-cloud",
+      "relation": "covers_region",
+      "to": "日本",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "xiaoming-cloud",
+      "relation": "covers_region",
+      "to": "新加坡",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "xiaoming-cloud",
+      "relation": "covers_region",
+      "to": "美国",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "worryfree",
+      "relation": "uses_route",
+      "to": "直连",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "worryfree",
+      "relation": "covers_region",
+      "to": "香港",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "worryfree",
+      "relation": "covers_region",
+      "to": "台湾",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "worryfree",
+      "relation": "covers_region",
+      "to": "日本",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "worryfree",
+      "relation": "covers_region",
+      "to": "新加坡",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "worryfree",
+      "relation": "covers_region",
+      "to": "美国",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "worryfree",
+      "relation": "has_evidence",
+      "to": "ev-worryfree-speed-20260718",
+      "source": "原始截图归档"
+    },
+    {
+      "from": "worryfree",
+      "relation": "has_evidence",
+      "to": "ev-worryfree-streaming-20260718",
+      "source": "原始截图归档"
+    },
+    {
+      "from": "firefly",
+      "relation": "uses_protocol",
+      "to": "VLESS",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "firefly",
+      "relation": "uses_route",
+      "to": "IPLC",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "firefly",
+      "relation": "uses_route",
+      "to": "专线",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "firefly",
+      "relation": "covers_region",
+      "to": "香港",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "firefly",
+      "relation": "covers_region",
+      "to": "台湾",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "firefly",
+      "relation": "covers_region",
+      "to": "日本",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "firefly",
+      "relation": "covers_region",
+      "to": "新加坡",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "firefly",
+      "relation": "covers_region",
+      "to": "美国",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "yuzoucloud",
+      "relation": "uses_protocol",
+      "to": "VLESS",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "yuzoucloud",
+      "relation": "has_evidence",
+      "to": "ev-yuzoucloud-speed-20260811",
+      "source": "原始截图归档"
+    },
+    {
+      "from": "civetnet",
+      "relation": "covers_region",
+      "to": "香港",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "civetnet",
+      "relation": "covers_region",
+      "to": "台湾",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "civetnet",
+      "relation": "covers_region",
+      "to": "日本",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "civetnet",
+      "relation": "covers_region",
+      "to": "新加坡",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "civetnet",
+      "relation": "covers_region",
+      "to": "美国",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "civetnet",
+      "relation": "has_evidence",
+      "to": "ev-civetnet-speed-20260811",
+      "source": "原始截图归档"
+    },
+    {
+      "from": "yifanyun",
+      "relation": "uses_protocol",
+      "to": "VLESS",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "yifanyun",
+      "relation": "uses_protocol",
+      "to": "Shadowsocks",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "yifanyun",
+      "relation": "uses_protocol",
+      "to": "Hysteria 2",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "yifanyun",
+      "relation": "uses_route",
+      "to": "IEPL",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "yifanyun",
+      "relation": "uses_route",
+      "to": "专线",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "yifanyun",
+      "relation": "covers_region",
+      "to": "香港",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "yifanyun",
+      "relation": "covers_region",
+      "to": "台湾",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "yifanyun",
+      "relation": "covers_region",
+      "to": "日本",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "yifanyun",
+      "relation": "covers_region",
+      "to": "新加坡",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "yifanyun",
+      "relation": "covers_region",
+      "to": "美国",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "yifanyun",
+      "relation": "has_evidence",
+      "to": "ev-yifanyun-speed-20260811",
+      "source": "原始截图归档"
+    },
+    {
+      "from": "sogoyun",
+      "relation": "uses_protocol",
+      "to": "VLESS",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "sogoyun",
+      "relation": "uses_route",
+      "to": "IEPL",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "sogoyun",
+      "relation": "uses_route",
+      "to": "BGP",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "sogoyun",
+      "relation": "uses_route",
+      "to": "专线",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "sogoyun",
+      "relation": "covers_region",
+      "to": "香港",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "sogoyun",
+      "relation": "covers_region",
+      "to": "台湾",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "sogoyun",
+      "relation": "covers_region",
+      "to": "日本",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "sogoyun",
+      "relation": "covers_region",
+      "to": "新加坡",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "sogoyun",
+      "relation": "covers_region",
+      "to": "美国",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "sogoyun",
+      "relation": "has_evidence",
+      "to": "ev-sogoyun-speed-20260811",
+      "source": "原始截图归档"
+    },
+    {
+      "from": "kexinyun",
+      "relation": "uses_protocol",
+      "to": "VLESS",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "kexinyun",
+      "relation": "uses_route",
+      "to": "IEPL",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "kexinyun",
+      "relation": "uses_route",
+      "to": "专线",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "kexinyun",
+      "relation": "has_evidence",
+      "to": "ev-kexinyun-speed-20260811",
+      "source": "原始截图归档"
+    },
+    {
+      "from": "flashleap",
+      "relation": "uses_route",
+      "to": "IPLC",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "flashleap",
+      "relation": "uses_route",
+      "to": "专线",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "flashleap",
+      "relation": "covers_region",
+      "to": "香港",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "flashleap",
+      "relation": "covers_region",
+      "to": "台湾",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "flashleap",
+      "relation": "covers_region",
+      "to": "日本",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "flashleap",
+      "relation": "covers_region",
+      "to": "新加坡",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "flashleap",
+      "relation": "covers_region",
+      "to": "美国",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "globalcloud",
+      "relation": "uses_protocol",
+      "to": "Shadowsocks",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "globalcloud",
+      "relation": "uses_protocol",
+      "to": "Trojan",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "globalcloud",
+      "relation": "uses_route",
+      "to": "IEPL",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "globalcloud",
+      "relation": "uses_route",
+      "to": "IPLC",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "globalcloud",
+      "relation": "uses_route",
+      "to": "BGP",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "globalcloud",
+      "relation": "uses_route",
+      "to": "中转",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "globalcloud",
+      "relation": "uses_route",
+      "to": "专线",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "globalcloud",
+      "relation": "covers_region",
+      "to": "香港",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "globalcloud",
+      "relation": "covers_region",
+      "to": "台湾",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "globalcloud",
+      "relation": "covers_region",
+      "to": "日本",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "globalcloud",
+      "relation": "covers_region",
+      "to": "新加坡",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "globalcloud",
+      "relation": "covers_region",
+      "to": "美国",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "globalcloud",
+      "relation": "has_evidence",
+      "to": "ev-globalcloud-speed-20260811",
+      "source": "原始截图归档"
+    },
+    {
+      "from": "shandianshu",
+      "relation": "uses_protocol",
+      "to": "VLESS",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "shandianshu",
+      "relation": "uses_route",
+      "to": "IEPL",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "shandianshu",
+      "relation": "uses_route",
+      "to": "专线",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "yunjiexian",
+      "relation": "uses_protocol",
+      "to": "VLESS",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "yunjiexian",
+      "relation": "uses_route",
+      "to": "IEPL",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "yunjiexian",
+      "relation": "uses_route",
+      "to": "专线",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "liulianyun",
+      "relation": "uses_route",
+      "to": "IEPL",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "liulianyun",
+      "relation": "uses_route",
+      "to": "专线",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "shenxing",
+      "relation": "uses_protocol",
+      "to": "VLESS",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "shenxing",
+      "relation": "uses_route",
+      "to": "IEPL",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "shenxing",
+      "relation": "uses_route",
+      "to": "专线",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "huanqiuti",
+      "relation": "uses_protocol",
+      "to": "VLESS",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "huanqiuti",
+      "relation": "uses_route",
+      "to": "IEPL",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "huanqiuti",
+      "relation": "uses_route",
+      "to": "专线",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "tiziyun",
+      "relation": "uses_protocol",
+      "to": "VLESS",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "tiziyun",
+      "relation": "uses_route",
+      "to": "IEPL",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "tiziyun",
+      "relation": "uses_route",
+      "to": "专线",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "tiziyun",
+      "relation": "covers_region",
+      "to": "香港",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "tiziyun",
+      "relation": "covers_region",
+      "to": "台湾",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "tiziyun",
+      "relation": "covers_region",
+      "to": "日本",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "tiziyun",
+      "relation": "covers_region",
+      "to": "新加坡",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "tiziyun",
+      "relation": "covers_region",
+      "to": "美国",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "uses_protocol",
+      "to": "VLESS",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "uses_protocol",
+      "to": "Trojan",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "uses_route",
+      "to": "IEPL",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "uses_route",
+      "to": "专线",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "covers_region",
+      "to": "台湾",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "covers_region",
+      "to": "美国",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "wavenet",
+      "relation": "uses_route",
+      "to": "IEPL",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "wavenet",
+      "relation": "uses_route",
+      "to": "专线",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "edgenova",
+      "relation": "uses_route",
+      "to": "IEPL",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "edgenova",
+      "relation": "uses_route",
+      "to": "IPLC",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "edgenova",
+      "relation": "uses_route",
+      "to": "BGP",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "edgenova",
+      "relation": "uses_route",
+      "to": "直连",
+      "source": "推广机场品牌清单 V2.2"
+    },
+    {
+      "from": "clash-verge-rev",
+      "relation": "runs_on",
+      "to": "Windows",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "clash-verge-rev",
+      "relation": "runs_on",
+      "to": "macOS",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "clash-verge-rev",
+      "relation": "runs_on",
+      "to": "Linux",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "v2rayn",
+      "relation": "runs_on",
+      "to": "Windows",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "v2rayn",
+      "relation": "runs_on",
+      "to": "macOS",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "v2rayn",
+      "relation": "runs_on",
+      "to": "Linux",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "flclash",
+      "relation": "runs_on",
+      "to": "Windows",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "flclash",
+      "relation": "runs_on",
+      "to": "Android",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "flclash",
+      "relation": "runs_on",
+      "to": "macOS",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "flclash",
+      "relation": "runs_on",
+      "to": "Linux",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "clash-nyanpasu",
+      "relation": "runs_on",
+      "to": "Windows",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "clash-nyanpasu",
+      "relation": "runs_on",
+      "to": "macOS",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "clash-nyanpasu",
+      "relation": "runs_on",
+      "to": "Linux",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "hiddify",
+      "relation": "runs_on",
+      "to": "Windows",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "hiddify",
+      "relation": "runs_on",
+      "to": "Android",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "hiddify",
+      "relation": "runs_on",
+      "to": "iOS",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "hiddify",
+      "relation": "runs_on",
+      "to": "iPadOS",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "hiddify",
+      "relation": "runs_on",
+      "to": "macOS",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "hiddify",
+      "relation": "runs_on",
+      "to": "Linux",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "karing",
+      "relation": "runs_on",
+      "to": "Windows",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "karing",
+      "relation": "runs_on",
+      "to": "Android",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "karing",
+      "relation": "runs_on",
+      "to": "iOS",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "karing",
+      "relation": "runs_on",
+      "to": "iPadOS",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "karing",
+      "relation": "runs_on",
+      "to": "macOS",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "karing",
+      "relation": "runs_on",
+      "to": "Linux",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "clash-mi",
+      "relation": "runs_on",
+      "to": "Windows",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "clash-mi",
+      "relation": "runs_on",
+      "to": "Android",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "clash-mi",
+      "relation": "runs_on",
+      "to": "iOS",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "clash-mi",
+      "relation": "runs_on",
+      "to": "iPadOS",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "clash-mi",
+      "relation": "runs_on",
+      "to": "macOS",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "clash-mi",
+      "relation": "runs_on",
+      "to": "Linux",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "clash-party",
+      "relation": "runs_on",
+      "to": "Windows（原资料）；macOS",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "clash-party",
+      "relation": "runs_on",
+      "to": "Linux安装包需按发行版核对",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "v2rayng",
+      "relation": "runs_on",
+      "to": "Android",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "clash-meta-for-android",
+      "relation": "runs_on",
+      "to": "Android",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "nekobox-android",
+      "relation": "runs_on",
+      "to": "Android",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "sing-box-android",
+      "relation": "runs_on",
+      "to": "Android",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "shadowrocket",
+      "relation": "runs_on",
+      "to": "iOS",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "shadowrocket",
+      "relation": "runs_on",
+      "to": "iPadOS（原资料）；其他Apple设备以商店为准",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "stash",
+      "relation": "runs_on",
+      "to": "iOS",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "stash",
+      "relation": "runs_on",
+      "to": "iPadOS（原资料）；Apple TV等以商店为准",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "quantumult-x",
+      "relation": "runs_on",
+      "to": "iOS",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "quantumult-x",
+      "relation": "runs_on",
+      "to": "iPadOS（原资料）；其他Apple设备以商店为准",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "surge-ios",
+      "relation": "runs_on",
+      "to": "iOS",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "surge-ios",
+      "relation": "runs_on",
+      "to": "iPadOS",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "sing-box-ios",
+      "relation": "runs_on",
+      "to": "iOS",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "sing-box-ios",
+      "relation": "runs_on",
+      "to": "iPadOS",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "streisand",
+      "relation": "runs_on",
+      "to": "iOS",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "streisand",
+      "relation": "runs_on",
+      "to": "iPadOS",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "potatso",
+      "relation": "runs_on",
+      "to": "iOS",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "potatso",
+      "relation": "runs_on",
+      "to": "iPadOS（原资料）",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "oneclick",
+      "relation": "runs_on",
+      "to": "iOS",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "oneclick",
+      "relation": "runs_on",
+      "to": "iPadOS（原资料）；其他Apple设备以商店为准",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "surge-mac",
+      "relation": "runs_on",
+      "to": "macOS",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "sing-box-macos",
+      "relation": "runs_on",
+      "to": "macOS",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "v2raya",
+      "relation": "runs_on",
+      "to": "Linux",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "v2raya",
+      "relation": "runs_on",
+      "to": "部分路由与网关（原资料）；项目亦列Windows",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "v2raya",
+      "relation": "runs_on",
+      "to": "macOS",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "sing-box-desktop",
+      "relation": "runs_on",
+      "to": "Linux（原资料）；官方目录另列Windows",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "openclash",
+      "relation": "runs_on",
+      "to": "OpenWrt",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "passwall2",
+      "relation": "runs_on",
+      "to": "OpenWrt",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "nikki",
+      "relation": "runs_on",
+      "to": "OpenWrt",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "homeproxy",
+      "relation": "runs_on",
+      "to": "OpenWrt",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "homeproxy",
+      "relation": "runs_on",
+      "to": "ImmortalWrt环境（具体固件需核实）",
+      "source": "客户端知识库 V2.0"
+    },
+    {
+      "from": "ai-chatgpt",
+      "relation": "belongs_to_category",
+      "to": "对话助手",
+      "source": "AI工具知识库 V1.0"
+    },
+    {
+      "from": "ai-claude",
+      "relation": "belongs_to_category",
+      "to": "对话助手",
+      "source": "AI工具知识库 V1.0"
+    },
+    {
+      "from": "ai-gemini",
+      "relation": "belongs_to_category",
+      "to": "对话助手",
+      "source": "AI工具知识库 V1.0"
+    },
+    {
+      "from": "ai-grok",
+      "relation": "belongs_to_category",
+      "to": "对话助手",
+      "source": "AI工具知识库 V1.0"
+    },
+    {
+      "from": "ai-deepseek",
+      "relation": "belongs_to_category",
+      "to": "对话助手",
+      "source": "AI工具知识库 V1.0"
+    },
+    {
+      "from": "ai-kimi",
+      "relation": "belongs_to_category",
+      "to": "对话助手",
+      "source": "AI工具知识库 V1.0"
+    },
+    {
+      "from": "ai-qwen",
+      "relation": "belongs_to_category",
+      "to": "对话助手",
+      "source": "AI工具知识库 V1.0"
+    },
+    {
+      "from": "ai-doubao",
+      "relation": "belongs_to_category",
+      "to": "对话助手",
+      "source": "AI工具知识库 V1.0"
+    },
+    {
+      "from": "ai-yuanbao",
+      "relation": "belongs_to_category",
+      "to": "对话助手",
+      "source": "AI工具知识库 V1.0"
+    },
+    {
+      "from": "ai-microsoft-copilot",
+      "relation": "belongs_to_category",
+      "to": "办公翻译",
+      "source": "AI工具知识库 V1.0"
+    },
+    {
+      "from": "ai-codex",
+      "relation": "belongs_to_category",
+      "to": "编程开发",
+      "source": "AI工具知识库 V1.0"
+    },
+    {
+      "from": "ai-antigravity",
+      "relation": "belongs_to_category",
+      "to": "编程开发",
+      "source": "AI工具知识库 V1.0"
+    },
+    {
+      "from": "ai-claude-code",
+      "relation": "belongs_to_category",
+      "to": "编程开发",
+      "source": "AI工具知识库 V1.0"
+    },
+    {
+      "from": "ai-cursor",
+      "relation": "belongs_to_category",
+      "to": "编程开发",
+      "source": "AI工具知识库 V1.0"
+    },
+    {
+      "from": "ai-github-copilot",
+      "relation": "belongs_to_category",
+      "to": "编程开发",
+      "source": "AI工具知识库 V1.0"
+    },
+    {
+      "from": "ai-devin-desktop",
+      "relation": "belongs_to_category",
+      "to": "编程开发",
+      "source": "AI工具知识库 V1.0"
+    },
+    {
+      "from": "ai-google-ai-studio",
+      "relation": "belongs_to_category",
+      "to": "编程开发",
+      "source": "AI工具知识库 V1.0"
+    },
+    {
+      "from": "ai-perplexity",
+      "relation": "belongs_to_category",
+      "to": "搜索研究",
+      "source": "AI工具知识库 V1.0"
+    },
+    {
+      "from": "ai-notebooklm",
+      "relation": "belongs_to_category",
+      "to": "搜索研究",
+      "source": "AI工具知识库 V1.0"
+    },
+    {
+      "from": "ai-elicit",
+      "relation": "belongs_to_category",
+      "to": "搜索研究",
+      "source": "AI工具知识库 V1.0"
+    },
+    {
+      "from": "ai-consensus",
+      "relation": "belongs_to_category",
+      "to": "搜索研究",
+      "source": "AI工具知识库 V1.0"
+    },
+    {
+      "from": "ai-notion-ai",
+      "relation": "belongs_to_category",
+      "to": "办公翻译",
+      "source": "AI工具知识库 V1.0"
+    },
+    {
+      "from": "ai-gamma",
+      "relation": "belongs_to_category",
+      "to": "办公翻译",
+      "source": "AI工具知识库 V1.0"
+    },
+    {
+      "from": "ai-deepl",
+      "relation": "belongs_to_category",
+      "to": "办公翻译",
+      "source": "AI工具知识库 V1.0"
+    },
+    {
+      "from": "ai-grammarly",
+      "relation": "belongs_to_category",
+      "to": "办公翻译",
+      "source": "AI工具知识库 V1.0"
+    },
+    {
+      "from": "ai-ollama",
+      "relation": "belongs_to_category",
+      "to": "本地与自动化",
+      "source": "AI工具知识库 V1.0"
+    },
+    {
+      "from": "ai-lm-studio",
+      "relation": "belongs_to_category",
+      "to": "本地与自动化",
+      "source": "AI工具知识库 V1.0"
+    },
+    {
+      "from": "ai-hugging-face",
+      "relation": "belongs_to_category",
+      "to": "本地与自动化",
+      "source": "AI工具知识库 V1.0"
+    },
+    {
+      "from": "ai-openrouter",
+      "relation": "belongs_to_category",
+      "to": "本地与自动化",
+      "source": "AI工具知识库 V1.0"
+    },
+    {
+      "from": "ai-dify",
+      "relation": "belongs_to_category",
+      "to": "本地与自动化",
+      "source": "AI工具知识库 V1.0"
+    },
+    {
+      "from": "ai-n8n",
+      "relation": "belongs_to_category",
+      "to": "本地与自动化",
+      "source": "AI工具知识库 V1.0"
+    },
+    {
+      "from": "cloudflare-speed-test",
+      "relation": "belongs_to_category",
+      "to": "免费网络资源与检测",
+      "source": "免费资源知识库 V1.0"
+    },
+    {
+      "from": "fast-com",
+      "relation": "belongs_to_category",
+      "to": "免费网络资源与检测",
+      "source": "免费资源知识库 V1.0"
+    },
+    {
+      "from": "google-public-dns",
+      "relation": "belongs_to_category",
+      "to": "免费网络资源与检测",
+      "source": "免费资源知识库 V1.0"
+    },
+    {
+      "from": "ripestat",
+      "relation": "belongs_to_category",
+      "to": "免费网络资源与检测",
+      "source": "免费资源知识库 V1.0"
+    },
+    {
+      "from": "proton-vpn-free",
+      "relation": "belongs_to_category",
+      "to": "免费网络资源与检测",
+      "source": "免费资源知识库 V1.0"
+    },
+    {
+      "from": "windscribe-free",
+      "relation": "belongs_to_category",
+      "to": "免费网络资源与检测",
+      "source": "免费资源知识库 V1.0"
+    },
+    {
+      "from": "google-search-console",
+      "relation": "belongs_to_category",
+      "to": "免费SEO与网站检测",
+      "source": "免费资源知识库 V1.0"
+    },
+    {
+      "from": "bing-webmaster-tools",
+      "relation": "belongs_to_category",
+      "to": "免费SEO与网站检测",
+      "source": "免费资源知识库 V1.0"
+    },
+    {
+      "from": "pagespeed-insights",
+      "relation": "belongs_to_category",
+      "to": "免费SEO与网站检测",
+      "source": "免费资源知识库 V1.0"
+    },
+    {
+      "from": "rich-results-test",
+      "relation": "belongs_to_category",
+      "to": "免费SEO与网站检测",
+      "source": "免费资源知识库 V1.0"
+    },
+    {
+      "from": "schema-validator",
+      "relation": "belongs_to_category",
+      "to": "免费SEO与网站检测",
+      "source": "免费资源知识库 V1.0"
+    },
+    {
+      "from": "w3c-validator",
+      "relation": "belongs_to_category",
+      "to": "免费SEO与网站检测",
+      "source": "免费资源知识库 V1.0"
+    },
+    {
+      "from": "github",
+      "relation": "belongs_to_category",
+      "to": "免费建站与开发资源",
+      "source": "免费资源知识库 V1.0"
+    },
+    {
+      "from": "github-pages",
+      "relation": "belongs_to_category",
+      "to": "免费建站与开发资源",
+      "source": "免费资源知识库 V1.0"
+    },
+    {
+      "from": "cloudflare-pages",
+      "relation": "belongs_to_category",
+      "to": "免费建站与开发资源",
+      "source": "免费资源知识库 V1.0"
+    },
+    {
+      "from": "astro",
+      "relation": "belongs_to_category",
+      "to": "免费建站与开发资源",
+      "source": "免费资源知识库 V1.0"
+    },
+    {
+      "from": "vitepress",
+      "relation": "belongs_to_category",
+      "to": "免费建站与开发资源",
+      "source": "免费资源知识库 V1.0"
+    },
+    {
+      "from": "pagefind",
+      "relation": "belongs_to_category",
+      "to": "免费建站与开发资源",
+      "source": "免费资源知识库 V1.0"
+    },
+    {
+      "from": "pdf24",
+      "relation": "belongs_to_category",
+      "to": "免费在线与办公工具",
+      "source": "免费资源知识库 V1.0"
+    },
+    {
+      "from": "squoosh",
+      "relation": "belongs_to_category",
+      "to": "免费在线与办公工具",
+      "source": "免费资源知识库 V1.0"
+    },
+    {
+      "from": "photopea",
+      "relation": "belongs_to_category",
+      "to": "免费在线与办公工具",
+      "source": "免费资源知识库 V1.0"
+    },
+    {
+      "from": "drawio",
+      "relation": "belongs_to_category",
+      "to": "免费在线与办公工具",
+      "source": "免费资源知识库 V1.0"
+    },
+    {
+      "from": "excalidraw",
+      "relation": "belongs_to_category",
+      "to": "免费在线与办公工具",
+      "source": "免费资源知识库 V1.0"
+    },
+    {
+      "from": "libreoffice",
+      "relation": "belongs_to_category",
+      "to": "免费在线与办公工具",
+      "source": "免费资源知识库 V1.0"
+    },
+    {
+      "from": "7zip",
+      "relation": "belongs_to_category",
+      "to": "免费开源桌面软件",
+      "source": "免费资源知识库 V1.0"
+    },
+    {
+      "from": "vlc",
+      "relation": "belongs_to_category",
+      "to": "免费开源桌面软件",
+      "source": "免费资源知识库 V1.0"
+    },
+    {
+      "from": "obs",
+      "relation": "belongs_to_category",
+      "to": "免费开源桌面软件",
+      "source": "免费资源知识库 V1.0"
+    },
+    {
+      "from": "gimp",
+      "relation": "belongs_to_category",
+      "to": "免费开源桌面软件",
+      "source": "免费资源知识库 V1.0"
+    },
+    {
+      "from": "inkscape",
+      "relation": "belongs_to_category",
+      "to": "免费开源桌面软件",
+      "source": "免费资源知识库 V1.0"
+    },
+    {
+      "from": "audacity",
+      "relation": "belongs_to_category",
+      "to": "免费开源桌面软件",
+      "source": "免费资源知识库 V1.0"
+    },
+    {
+      "from": "chatgpt-free",
+      "relation": "belongs_to_category",
+      "to": "免费AI资源",
+      "source": "免费资源知识库 V1.0"
+    },
+    {
+      "from": "claude-free",
+      "relation": "belongs_to_category",
+      "to": "免费AI资源",
+      "source": "免费资源知识库 V1.0"
+    },
+    {
+      "from": "gemini-free",
+      "relation": "belongs_to_category",
+      "to": "免费AI资源",
+      "source": "免费资源知识库 V1.0"
+    },
+    {
+      "from": "perplexity-free",
+      "relation": "belongs_to_category",
+      "to": "免费AI资源",
+      "source": "免费资源知识库 V1.0"
+    },
+    {
+      "from": "ollama",
+      "relation": "belongs_to_category",
+      "to": "免费AI资源",
+      "source": "免费资源知识库 V1.0"
+    },
+    {
+      "from": "lm-studio",
+      "relation": "belongs_to_category",
+      "to": "免费AI资源",
+      "source": "免费资源知识库 V1.0"
+    }
+  ]
+}

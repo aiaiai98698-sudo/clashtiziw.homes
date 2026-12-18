@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Plan",
+  "type": "object",
+  "required": [
+    "planId",
+    "brandId",
+    "name",
+    "billingCycle",
+    "priceRaw",
+    "trafficRaw"
+  ],
+  "properties": {
+    "planId": {
+      "type": "string"
+    },
+    "brandId": {
+      "type": "string"
+    },
+    "priceCny": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "trafficGb": {
+      "type": [
+        "number",
+        "null"
+      ]
+    }
+  }
+}

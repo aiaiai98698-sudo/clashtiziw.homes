@@ -1,0 +1,260 @@
+{
+  "testedAt": "2026-12-17",
+  "note": "Laboratory measurement on local ephemeral HTTP server (not field RUM data).",
+  "viewportsTested": [
+    320,
+    360,
+    375,
+    390,
+    414,
+    768,
+    1024,
+    1280,
+    1440,
+    1920
+  ],
+  "checksRun": 22,
+  "searchTests": [
+    {
+      "term": "光速云",
+      "count": 12
+    },
+    {
+      "term": "Clash Verge Rev",
+      "count": 12
+    },
+    {
+      "term": "IEPL",
+      "count": 12
+    }
+  ],
+  "labPerf": {
+    "labCls": 0,
+    "domContentLoadedMs": 176,
+    "loadEventMs": 177
+  },
+  "failureCount": 0,
+  "failures": [],
+  "details": [
+    {
+      "width": 320,
+      "route": "/",
+      "status": 200,
+      "overflow": 0,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "brokenImgs": [],
+      "ok": true
+    },
+    {
+      "width": 360,
+      "route": "/",
+      "status": 200,
+      "overflow": 0,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "brokenImgs": [],
+      "ok": true
+    },
+    {
+      "width": 375,
+      "route": "/",
+      "status": 200,
+      "overflow": 0,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "brokenImgs": [],
+      "ok": true
+    },
+    {
+      "width": 375,
+      "route": "/ranking/",
+      "status": 200,
+      "overflow": 0,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "brokenImgs": [],
+      "ok": true
+    },
+    {
+      "width": 375,
+      "route": "/brands/guangsuyun/",
+      "status": 200,
+      "overflow": 0,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "brokenImgs": [],
+      "ok": true
+    },
+    {
+      "width": 375,
+      "route": "/plans/",
+      "status": 200,
+      "overflow": 0,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "brokenImgs": [],
+      "ok": true
+    },
+    {
+      "width": 375,
+      "route": "/performance/",
+      "status": 200,
+      "overflow": 0,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "brokenImgs": [],
+      "ok": true
+    },
+    {
+      "width": 375,
+      "route": "/clients/",
+      "status": 200,
+      "overflow": 0,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "brokenImgs": [],
+      "ok": true
+    },
+    {
+      "width": 375,
+      "route": "/tools/",
+      "status": 200,
+      "overflow": 0,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "brokenImgs": [],
+      "ok": true
+    },
+    {
+      "width": 390,
+      "route": "/",
+      "status": 200,
+      "overflow": 0,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "brokenImgs": [],
+      "ok": true
+    },
+    {
+      "width": 414,
+      "route": "/",
+      "status": 200,
+      "overflow": 0,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "brokenImgs": [],
+      "ok": true
+    },
+    {
+      "width": 768,
+      "route": "/",
+      "status": 200,
+      "overflow": 0,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "brokenImgs": [],
+      "ok": true
+    },
+    {
+      "width": 1024,
+      "route": "/",
+      "status": 200,
+      "overflow": 0,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "brokenImgs": [],
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "route": "/",
+      "status": 200,
+      "overflow": 0,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "brokenImgs": [],
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "route": "/ranking/",
+      "status": 200,
+      "overflow": 0,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "brokenImgs": [],
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "route": "/brands/guangsuyun/",
+      "status": 200,
+      "overflow": 0,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "brokenImgs": [],
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "route": "/plans/",
+      "status": 200,
+      "overflow": 0,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "brokenImgs": [],
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "route": "/performance/",
+      "status": 200,
+      "overflow": 0,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "brokenImgs": [],
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "route": "/clients/",
+      "status": 200,
+      "overflow": 0,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "brokenImgs": [],
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "route": "/tools/",
+      "status": 200,
+      "overflow": 0,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "brokenImgs": [],
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "route": "/",
+      "status": 200,
+      "overflow": 0,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "brokenImgs": [],
+      "ok": true
+    },
+    {
+      "width": 1920,
+      "route": "/",
+      "status": 200,
+      "overflow": 0,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "brokenImgs": [],
+      "ok": true
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "protocols": [
+    {
+      "id": "vless",
+      "name": "VLESS",
+      "type": "现代无状态代理协议",
+      "transport": "TCP / WebSocket / gRPC / REALITY / XTLS",
+      "notes": "常用于 Xray-core、sing-box 与 Mihomo 核心，本身不内置加密，依赖 TLS 或 REALITY 传输层安全。",
+      "clashSupport": "Mihomo (Clash Meta) 及基于 Mihomo 的客户端支持；旧版原版 Clash 不支持。"
+    },
+    {
+      "id": "shadowsocks",
+      "name": "Shadowsocks (SS / SS2022)",
+      "type": "轻量级加密代理协议",
+      "transport": "TCP / UDP（AEAD / 2022-blake3）",
+      "notes": "跨平台兼容性极广，几乎所有主流客户端与路由器固件均原生支持，但协议特征依赖加密套件与传输封装。",
+      "clashSupport": "全系列 Clash / Mihomo / Shadowrocket / sing-box 客户端支持。"
+    },
+    {
+      "id": "trojan",
+      "name": "Trojan",
+      "type": "TLS 伪装代理协议",
+      "transport": "TLS over TCP",
+      "notes": "通过标准 HTTPS/TLS 握手复用常见 443 端口流量特征，对证书与域名配置有要求。",
+      "clashSupport": "主流 Mihomo、Clash Verge Rev、Shadowrocket、Stash 均支持。"
+    },
+    {
+      "id": "hysteria2",
+      "name": "Hysteria 2",
+      "type": "基于 QUIC 的 UDP 加速协议",
+      "transport": "QUIC / UDP + 拥塞控制",
+      "notes": "在丢包较高的弱网或直连链路中具备吞吐优势，但部分运营商对大流量 UDP 存在 QoS 限速。",
+      "clashSupport": "Mihomo 新版本、sing-box、Clash Verge Rev、Shadowrocket 支持；旧内核不支持。"
+    },
+    {
+      "id": "anytls",
+      "name": "AnyTLS",
+      "type": "新型 TLS 传输封装协议",
+      "transport": "TLS padding / 连接复用",
+      "notes": "在光速云等部分品牌电信专线节点中出现，需使用支持 AnyTLS 的较新内核（如新版本 Mihomo / sing-box）。",
+      "clashSupport": "需核对客户端内核版本是否已合入 AnyTLS 支持。"
+    }
+  ],
+  "routes": [
+    {
+      "id": "iepl",
+      "name": "IEPL（国际以太网专线）",
+      "layer": "L2 以太网跨境专线",
+      "characteristics": "点对点二层传输，端到端封装，不经过公网国际出口拥堵段；成本较高，具体晚高峰表现仍取决于入口带宽、超售比与落地质量。",
+      "mythCheck": "标注 IEPL 不等于永不波动或零丢包，需结合入口容量与实测快照评估。"
+    },
+    {
+      "id": "iplc",
+      "name": "IPLC（国际私有租用线路）",
+      "layer": "点对点私有跨境传输",
+      "characteristics": "传统私有专线概念，常用于低延迟点对点互联；部分机场仅在高级/极速/定制档位提供完整 IPLC。",
+      "mythCheck": "不能将高价档位的 IPLC 权益自动等同于入门轻量版线路。"
+    },
+    {
+      "id": "bgp-relay",
+      "name": "BGP 多线中转",
+      "layer": "国内 BGP 入口转发",
+      "characteristics": "通过国内多运营商 BGP 机房聚合流量再转发至境外落地，兼顾三网接入与成本，常见于中端性价比套餐。",
+      "mythCheck": "中转线路表现高度依赖国内入口抗拥堵能力与跨境段落质量。"
+    },
+    {
+      "id": "direct",
+      "name": "公网直连",
+      "layer": "普通公网国际出口",
+      "characteristics": "直接连接境外服务器，无国内专线中转成本，多见于极低价或备用套餐，晚高峰易受国际出口丢包影响。",
+      "mythCheck": "直连并非绝对不可用，部分优化线路（如 CN2 GIA / CMIN2）在特定运营商下可维持较好体验。"
+    }
+  ]
+}
